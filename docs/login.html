@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movia CNG Station</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+      tailwind.config = { corePlugins: { preflight: false } };
+    </script>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="flex flex-wrap gap-4 p-3 bg-emerald-800">
+      <strong class="mr-auto text-white">City CNG Station</strong
+      ><a href="/">Home</a><a href="feedback.html">Feedback</a
+      ><a href="admin.html">Staff</a>
+    </nav>
+    <main class="container py-4" style="max-width: 800px">
+      <p id="msg" class="fw-bold" role="status"></p>
+      <h1>Staff login</h1>
+      <form id="login" class="grid gap-2 max-w-sm mb-4">
+        <input
+          class="form-control"
+          name="name"
+          type="text"
+          placeholder="Username"
+          aria-label="Username"
+          required
+        /><input
+          class="form-control"
+          name="password"
+          type="password"
+          placeholder="Password"
+          aria-label="Password"
+          minlength="6"
+          required
+        /><button class="btn btn-success">Log in</button>
+      </form>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
